@@ -1,0 +1,6 @@
+<div
+  id="salary-app"
+  data-countries="<%= Employee::COUNTRIES.to_json %>"
+  data-job-titles="<%= Employee::JOB_TITLES.to_json %>"
+  data-departments="<%= Department.order(:name).pluck(:id, :name).map { |id, name| { id: id, name: name } }.to_json %>"
+></div>
