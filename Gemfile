@@ -62,4 +62,4 @@ end
 gem "rspec-rails", "~> 8.0"
 gem "factory_bot_rails", "~> 6.5"
 gem "faker", "~> 3.8"
-gem "rubocop", "~> 1.86"
+gem "rubocop", "~> 1.88"
